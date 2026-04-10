@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+static/uploads/*
+static/xai/*
+!static/uploads/.gitkeep
+!static/xai/.gitkeep
+models/*.pkl
+models/*.pickle
+models/*.pth
